@@ -1,7 +1,5 @@
 # テーブル一覧  
-## 1.商品情報テーブル　　
-- ID　id int pk/autoIncreament  
-# メルカリ検索情報テーブル・merukari_rules  
+## 1.商品情報テーブル　product information　
 - ID　id int pk/autoIncreament  
 - 商品ID　product_id int fk(products.id)  
 - キーワード　key_words longtext  
