@@ -2,7 +2,8 @@
 ## 1.商品情報テーブル　product information　
 - ID　id int pk/autoIncreament  
 - 商品ID　product_id int fk(products.id)  
-- キーワード　key_words longtext  
+- 商品名称  name  string
+- キーワード　key_words  
 - カテゴリID　category_id int  
 - 商品状態 product_status int  
 - 発送状況　delivery_id int  
