@@ -19,11 +19,11 @@
 - 更新時間:updated_at timestamp
 - ソフト削除:deleted_at  
 ## 3.ユーザーテーブル users  
-- D: id int pk/autoIncreament
-ログインの名前: name string
-E-Mail： email string unique()
-暗証番号: password string
-暗証番号を探す: remember_token varchar(100)
-作成時間:created_at timestamp
-更新時間:updated_at timestamp
-ソフト削除:deleted_at
+- ID: id int pk/autoIncreament  
+- ログインの名前: name string  
+- E-Mail： email string unique()  
+- 暗証番号: password string  
+- 暗証番号を探す: remember_token varchar(100)  
+- 作成時間:created_at timestamp  
+- 更新時間:updated_at timestamp  
+- ソフト削除:deleted_at  
