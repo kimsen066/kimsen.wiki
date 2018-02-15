@@ -11,7 +11,7 @@
 - 作成時間:created_at timestamp
 - 更新時間:updated_at timestamp
 - ソフト削除:deleted_at   
-## 2.カテギリテーブル　categories  
+## 2.カテゴリテーブル　categories  
 - ID: id int pk/autoIncreament
 - カテゴリ： category string
 - 親カテゴリ: parent_id int
